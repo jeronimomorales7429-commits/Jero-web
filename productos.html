@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productos - Mi Negocio</title>
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script defer src="../assets/js/core.js"></script>
+  <script defer src="../assets/js/cart.js"></script>
+  <script defer src="../assets/js/products.js"></script>
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <h1>Mi Negocio</h1>
+      <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="quienes_somos.html">Quiénes somos</a>
+        <a href="productos.html">Productos</a>
+        <a href="galeria.html">Galería</a>
+        <a href="contacto.html">Contacto</a>
+        <button class="carrito-btn" aria-label="Ver carrito">
+          <span class="carrito-icon">🛒</span>
+          <span class="carrito-contador">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Catálogo</h2>
+      <form class="buscador-productos" role="search" aria-label="Buscar productos" onsubmit="return false;">
+        <label for="filtroProductos" class="hidden">Buscar</label>
+        <input type="text" id="filtroProductos" placeholder="Buscar producto (ej: ron, aguardiente...)" autocomplete="off">
+        <div class="resultado-busqueda" aria-live="polite" id="resultadoBusqueda" style="font-size:.9em; margin-top:.4rem; color:var(--madera-media);"></div>
+      </form>
+      <div class="productos-grid">
+        <div class="producto-tarjeta fade-in" data-nombre="Ron Caldas" data-precio="45000" data-img="../imagenes/ron caldas.png" data-disponible="true">
+          <img src="../imagenes/ron caldas.png" alt="Ron Caldas" loading="lazy" width="120" height="120">
+          <h3>Ron Caldas</h3>
+          <p class="precio">$45.000</p>
+          <span class="estado disponible">Disponible</span>
+          <button class="btn-solicitar agregar-carrito">Agregar al carrito</button>
+        </div>
+        <div class="producto-tarjeta fade-in" data-nombre="Aguardiente Real" data-precio="63000" data-img="../imagenes/aguardientereal.png" data-disponible="true">
+          <img src="../imagenes/aguardientereal.png" alt="Aguardiente Real" loading="lazy" width="120" height="120">
+          <h3>Aguardiente Real</h3>
+          <p class="precio">$63.000</p>
+          <span class="estado disponible">Disponible</span>
+          <button class="btn-solicitar agregar-carrito">Agregar al carrito</button>
+        </div>
+        <div class="producto-tarjeta fade-in agotado" data-nombre="Buchanans" data-precio="102900" data-img="../imagenes/buchanans.webp" data-disponible="false">
+          <img src="../imagenes/buchanans.webp" alt="Buchanans" loading="lazy" width="120" height="120">
+          <h3>Buchanans</h3>
+          <p class="precio">$102.900</p>
+          <span class="estado agotado">Agotado</span>
+          <button class="btn-solicitar agregar-carrito" disabled>Agregar al carrito</button>
+        </div>
+        <div class="producto-tarjeta fade-in" data-nombre="Aguardiente Amarillo" data-precio="52000" data-img="../imagenes/aguardiente amatillo.jpg" data-disponible="true">
+          <img src="../imagenes/aguardiente amatillo.jpg" alt="Aguardiente Amarillo" loading="lazy" width="120" height="120">
+          <h3>Aguardiente Amarillo</h3>
+          <p class="precio">$52.000</p>
+          <span class="estado disponible">Disponible</span>
+          <button class="btn-solicitar agregar-carrito">Agregar al carrito</button>
+        </div>
+        <div class="producto-tarjeta fade-in" data-nombre="Aguardiente Rojo" data-precio="51000" data-img="../imagenes/aguardiente rojo.jpg" data-disponible="true">
+          <img src="../imagenes/aguardiente rojo.jpg" alt="Aguardiente Rojo" loading="lazy" width="120" height="120">
+          <h3>Aguardiente Rojo</h3>
+          <p class="precio">$51.000</p>
+          <span class="estado disponible">Disponible</span>
+          <button class="btn-solicitar agregar-carrito">Agregar al carrito</button>
+        </div>
+        <div class="producto-tarjeta fade-in" data-nombre="Aguardiente Tapa Azul" data-precio="54000" data-img="../imagenes/aguardiente tapa azul.jpg" data-disponible="true">
+          <img src="../imagenes/aguardiente tapa azul.jpg" alt="Aguardiente Tapa Azul" loading="lazy" width="120" height="120">
+          <h3>Aguardiente Tapa Azul</h3>
+          <p class="precio">$54.000</p>
+          <span class="estado disponible">Disponible</span>
+          <button class="btn-solicitar agregar-carrito">Agregar al carrito</button>
+        </div>
+        <div class="producto-tarjeta fade-in" data-nombre="Aguardiente Verde" data-precio="55000" data-img="../imagenes/aguardiente verde .jpg" data-disponible="true">
+          <img src="../imagenes/aguardiente verde .jpg" alt="Aguardiente Verde" loading="lazy" width="120" height="120">
+          <h3>Aguardiente Verde</h3>
+          <p class="precio">$55.000</p>
+          <span class="estado disponible">Disponible</span>
+          <button class="btn-solicitar agregar-carrito">Agregar al carrito</button>
+        </div>
+        <div class="producto-tarjeta fade-in" data-nombre="Chivas Regal" data-precio="118000" data-img="../imagenes/chivas regal.jpg" data-disponible="true">
+          <img src="../imagenes/chivas regal.jpg" alt="Chivas Regal" loading="lazy" width="120" height="120">
+          <h3>Chivas Regal</h3>
+          <p class="precio">$118.000</p>
+          <span class="estado disponible">Disponible</span>
+          <button class="btn-solicitar agregar-carrito">Agregar al carrito</button>
+        </div>
+        <div class="producto-tarjeta fade-in" data-nombre="Jack Daniel's" data-precio="127000" data-img="../imagenes/jack daniels.jpg" data-disponible="true">
+          <img src="../imagenes/jack daniels.jpg" alt="Jack Daniel's" loading="lazy" width="120" height="120">
+          <h3>Jack Daniel's</h3>
+          <p class="precio">$127.000</p>
+          <span class="estado disponible">Disponible</span>
+          <button class="btn-solicitar agregar-carrito">Agregar al carrito</button>
+        </div>
+        <div class="producto-tarjeta fade-in" data-nombre="Old Parr" data-precio="136000" data-img="../imagenes/old parr.jpg" data-disponible="true">
+          <img src="../imagenes/old parr.jpg" alt="Old Parr" loading="lazy" width="120" height="120">
+          <h3>Old Parr</h3>
+          <p class="precio">$136.000</p>
+          <span class="estado disponible">Disponible</span>
+          <button class="btn-solicitar agregar-carrito">Agregar al carrito</button>
+        </div>
+        <div class="producto-tarjeta fade-in" data-nombre="Ron Blanco" data-precio="42000" data-img="../imagenes/ron blanco .jpg" data-disponible="true">
+          <img src="../imagenes/ron blanco .jpg" alt="Ron Blanco" loading="lazy" width="120" height="120">
+          <h3>Ron Blanco</h3>
+          <p class="precio">$42.000</p>
+          <span class="estado disponible">Disponible</span>
+          <button class="btn-solicitar agregar-carrito">Agregar al carrito</button>
+        </div>
+        <div class="producto-tarjeta fade-in" data-nombre="Ron Medellín" data-precio="61000" data-img="../imagenes/ron medellin.jpg" data-disponible="true">
+          <img src="../imagenes/ron medellin.jpg" alt="Ron Medellín" loading="lazy" width="120" height="120">
+          <h3>Ron Medellín</h3>
+          <p class="precio">$61.000</p>
+          <span class="estado disponible">Disponible</span>
+          <button class="btn-solicitar agregar-carrito">Agregar al carrito</button>
+        </div>
+        <div class="producto-tarjeta fade-in" data-nombre="Ron Viejo de Caldas" data-precio="58000" data-img="../imagenes/ron viejo de caldas .jpg" data-disponible="true">
+          <img src="../imagenes/ron viejo de caldas .jpg" alt="Ron Viejo de Caldas" loading="lazy" width="120" height="120">
+          <h3>Ron Viejo de Caldas</h3>
+          <p class="precio">$58.000</p>
+          <span class="estado disponible">Disponible</span>
+          <button class="btn-solicitar agregar-carrito">Agregar al carrito</button>
+        </div>
+        <div class="producto-tarjeta fade-in" data-nombre="Trilogía" data-precio="99000" data-img="../imagenes/trilogia.png" data-disponible="true">
+          <img src="../imagenes/trilogia.png" alt="Trilogía" loading="lazy" width="120" height="120">
+          <h3>Trilogía</h3>
+          <p class="precio">$99.000</p>
+          <span class="estado disponible">Disponible</span>
+          <button class="btn-solicitar agregar-carrito">Agregar al carrito</button>
+        </div>
+      </div>
+      <p style="margin-top:2em;">¿Necesitas una cotización más personalizada? <a href="contacto.html">Escríbenos</a>.</p>
+    </section>
+
+  </main>
+
+  <!-- Panel emergente del carrito -->
+  <div class="carrito-panel" id="carritoPanel">
+    <div class="carrito-panel-contenido">
+      <button class="carrito-cerrar" aria-label="Cerrar carrito">&times;</button>
+      <h2>Tu carrito</h2>
+      <div class="carrito-lista"></div>
+      <div class="carrito-total"></div>
+      <button class="carrito-enviar">Enviar pedido</button>
+    </div>
+  </div>
+
+  <hr>
+
+  <a href="https://wa.me/573245721373" class="whatsapp-float" target="_blank" rel="noopener" title="Contáctanos por WhatsApp">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+  <footer>
+    <p>&copy; 2025 Mi Licorera</p>
+  </footer>
+</body>
+</html>

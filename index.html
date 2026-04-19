@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inicio | Whiskys y Licores - Mi Licorera</title>
+  <meta name="description" content="Whiskys destacados en Mi Licorera: Buchanans, Chivas Regal, Old Parr y Jack Daniel's. Conoce nuestro catálogo completo de licores en Medellín.">
+  <link rel="stylesheet" href="../assets/css/main.css">
+  <script defer src="../assets/js/core.js"></script>
+  <script defer src="../assets/js/cart.js"></script>
+  <style>
+    /* === Estilos locales puntuales de Inicio (ideal migrar a main.css si se consolidan) === */
+    /* Versión simplificada: grid de whiskys como figuras sin tarjetas extra */
+  .whisky-grid-simplificada { display:flex; flex-wrap:nowrap; gap:1.1rem; margin:1rem auto .6rem; justify-content:center; max-width:980px; }
+  .whisky-grid-simplificada figure { flex:0 0 165px; }
+  @media (max-width:720px){
+    .whisky-grid-simplificada { overflow-x:auto; justify-content:flex-start; padding-bottom:.4rem; -webkit-overflow-scrolling:touch; }
+    .whisky-grid-simplificada::-webkit-scrollbar { height:8px; }
+    .whisky-grid-simplificada::-webkit-scrollbar-thumb { background: var(--madera-media); border-radius:4px; }
+  }
+  .whisky-grid-simplificada figure { margin:0; background:var(--blanco); padding:.65rem .65rem .85rem; width:160px; text-align:center; }
+    .whisky-grid-simplificada figure img { width:100%; height:160px; object-fit:contain; border:1px solid var(--madera-media); background:#fffdf9; }
+    .whisky-grid-simplificada figcaption { font-size:.85rem; letter-spacing:.3px; color:var(--madera-oscura); margin-top:.4rem; }
+    .whisky-grid-simplificada figure:hover { box-shadow:0 4px 14px rgba(0,0,0,.12); transform:translateY(-3px); }
+    .whisky-grid-simplificada figure { transition:box-shadow .25s, transform .25s; border-radius:10px; }
+  .btn-catalogo { margin-top:.3rem; display:inline-block; }
+  .catalogo-centro { text-align:center; }
+  </style>
+</head>
+<body>
+  <header>
+    <!-- Encabezado global reutilizado en todas las páginas (branding + navegación + acceso a carrito) -->
+    <div class="header-content">
+      <h1>Mi Negocio</h1>
+      <button class="menu-toggle" aria-label="Abrir menú">☰</button>
+      <nav>
+        <a href="index.html">Inicio</a>
+        <a href="quienes_somos.html">Quiénes somos</a> 
+        <a href="productos.html">Productos</a>
+        <a href="galeria.html">Galería</a>
+        <a href="contacto.html">Contacto</a>
+        <button class="carrito-btn" aria-label="Ver carrito">
+          <span class="carrito-icon">🛒</span>
+          <span class="carrito-contador">0</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Contenido principal: tarjetas temáticas (secciones) -->
+    <section class="card">
+      <!-- Bloque de bienvenida con mensaje de identidad de la licorera -->
+      <h2>Bienvenido a Mi Licorera</h2>
+      <p>Somos una licorera local en Medellín especializada en whiskys seleccionados y una cuidada oferta de licores. Calidad, confianza y atención cercana.</p>
+      <h3 style="margin-top:1.8rem; margin-bottom:.6rem; color:var(--madera-media);">Whiskys destacados</h3>
+      <!-- Fila única de productos estratégicos: usa flex nowrap → en móvil permite scroll lateral -->
+      <div class="whisky-grid-simplificada" aria-label="Whiskys destacados">
+        <figure>
+          <img src="../imagenes/buchanans.webp" alt="Buchanans" loading="lazy" width="150" height="160">
+          <figcaption>Buchanans</figcaption>
+        </figure>
+        <figure>
+          <img src="../imagenes/chivas regal.jpg" alt="Chivas Regal" loading="lazy" width="150" height="160">
+          <figcaption>Chivas Regal</figcaption>
+        </figure>
+        <figure>
+          <img src="../imagenes/old parr.jpg" alt="Old Parr" loading="lazy" width="150" height="160">
+          <figcaption>Old Parr</figcaption>
+        </figure>
+        <figure>
+          <img src="../imagenes/jack daniels.jpg" alt="Jack Daniel's" loading="lazy" width="150" height="160">
+          <figcaption>Jack Daniel's</figcaption>
+        </figure>
+      </div>
+      <div class="catalogo-centro">
+        <!-- CTA principal de la página de inicio hacia el catálogo completo -->
+        <a class="btn-catalogo" href="productos.html" aria-label="Ver catálogo completo de licores">Ver catálogo completo</a>
+      </div>
+    </section>
+    <section class="card">
+      <!-- Beneficios / Propuesta de valor resumida -->
+      <h3>¿Por qué elegirnos?</h3>
+      <ul>
+        <li>Atención cercana y personalizada</li>
+        <li>Productos de calidad</li>
+        <li>Precios competitivos</li>
+        <li>Ubicación estratégica en Medellín</li>
+      </ul>
+    </section>
+    <section class="card">
+      <!-- Información operativa básica -->
+      <h3>Horarios de atención</h3>
+      <ul>
+        <li>Lunes a Sábado: 10:00 am - 10:00 pm</li>
+        <li>Domingos y festivos: 12:00 pm - 8:00 pm</li>
+      </ul>
+    </section>
+    <section class="card">
+      <!-- Enlace a canal de contacto / conversión secundaria -->
+      <h3>¡Haz tu pedido!</h3>
+      <p>Contáctanos para cotizaciones o pedidos especiales. <a href="contacto.html">Haz clic aquí</a>.</p>
+    </section>
+  </main>
+
+  <hr>
+
+  <!-- Acceso rápido persistente a WhatsApp -->
+  <a href="https://wa.me/573245721373" class="whatsapp-float" target="_blank" rel="noopener" title="Contáctanos por WhatsApp">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+  <footer>
+    <!-- Pie global: derechos y posible ubicación futura para aviso legal / +18 -->
+    <p>&copy; 2025 Mi Licorera</p>
+  </footer>
+</body>
+</html>
